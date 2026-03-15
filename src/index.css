@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .message-bubble {
+    @apply max-w-xs lg:max-w-md px-4 py-2 rounded-lg;
+  }
+  
+  .user-message {
+    @apply bg-primary-600 text-white ml-auto;
+  }
+  
+  .agent-message {
+    @apply bg-white text-gray-900 border border-gray-200;
+  }
+  
+  .error-message {
+    @apply bg-red-50 text-red-900 border border-red-200;
+  }
+  
+  .rate-limit-message {
+    @apply bg-amber-50 text-amber-900 border border-amber-200;
+  }
+}
